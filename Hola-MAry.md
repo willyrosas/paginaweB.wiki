@@ -1,0 +1,3 @@
+SI tu curiosidad te llevo aqui, te habras ganado medio helado, pero no creo...
+
+YYo entre a tu wiki pero aun no publicas nada
